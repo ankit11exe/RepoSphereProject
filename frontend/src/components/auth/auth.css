@@ -1,0 +1,61 @@
+.login-box-wrapper{
+    height: 90%;
+    width: 100%;
+    padding: 20px 40px;
+    border-radius: 20px;
+    background-color: rgba(255, 255, 255, 0.086);
+    border: 1px solid rgba(255, 255, 255, 0.427);
+
+    backdrop-filter: blur(50px);
+}
+
+.login-box{
+    text-align: left;
+}
+
+.login-btn{
+    margin-left: 60px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    background-color:cadetblue;
+    border: none;
+    color: black;
+    height: 40px;
+    width: 80px;
+    font-size: small;
+}
+
+.login-btn:hover{
+    background-color: black;
+    color: cyan;
+    border: none;
+}
+
+.pass-box{
+    height: 50%;
+    width: 250px;
+    border: 1px solid rgba(255, 255, 255, 0.39);
+    border-radius: 15px;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+}
+
+.input{
+    height: 40px;
+    width: 250px;
+    border: 1px solid rgba(255, 255, 255, 0.648);
+    border-radius: 5px;
+    background-color: rgba(240, 255, 255, 0.27);
+    color: rgb(255, 255, 255);
+    text-align: center;
+    font-size: medium;
+    margin-bottom: 10px;
+    margin-top: 7px;
+}
+
+.login-heading{
+    display: flex;
+    justify-content: center;
+}
+

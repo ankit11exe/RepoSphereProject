@@ -1,0 +1,31 @@
+.profile-page-wrapper{
+    display: flex;
+    border: 1px solid rgba(255, 255, 255, 0.427);
+    border-radius: 10px;
+    width: 30%;
+    padding: 20px 40px;
+    align-items: center;
+    justify-content: center;
+    background-color:rgba(0, 0, 0, 0.26);
+    margin-left: 30%;
+    margin-top: 15%;
+    
+
+}
+
+.follow-btn{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 30px;
+    width: 120px;
+    background-color:rgb(145, 4, 79);
+    border: none;
+}
+
+.follow-btn:hover{
+    background-color:rgba(255, 255, 255, 0.316);
+    color: black;
+    border: none;
+}
+

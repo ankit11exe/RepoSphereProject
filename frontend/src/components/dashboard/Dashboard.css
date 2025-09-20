@@ -1,0 +1,51 @@
+#dashboard{
+    display: flex;
+    width: 1080px;
+    justify-content: space-between;
+}
+
+.left-container{
+    height: 60%;
+    width: 25%;
+    padding: 20px 40px;
+    border-radius: 20px;
+    background-color: rgba(255, 255, 255, 0.086);
+    border: 1px solid rgba(255, 255, 255, 0.427);
+
+    backdrop-filter: blur(50px);
+}
+
+.main-container{
+    height: 60%;
+    width: 40%;
+    padding: 20px 40px;
+    border-radius: 20px;
+    background-color: rgba(255, 255, 255, 0.086);
+    border: 1px solid rgba(255, 255, 255, 0.427);
+
+    backdrop-filter: blur(50px);
+}
+
+.right-container{
+    height: 60%;
+    width: 30%;
+    padding: 20px 40px;
+    border-radius: 20px;
+    background-color: rgba(255, 255, 255, 0.086);
+    border: 1px solid rgba(255, 255, 255, 0.427);
+
+    backdrop-filter: blur(50px);
+}
+
+.input{
+    height: 40px;
+    width: 250px;
+    border: 1px solid rgba(255, 255, 255, 0.648);
+    border-radius: 5px;
+    background-color: rgba(240, 255, 255, 0.27);
+    color: rgb(255, 255, 255);
+    text-align: center;
+    font-size: medium;
+    margin-bottom: 10px;
+    margin-top: 7px;
+}
